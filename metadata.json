@@ -1,0 +1,6 @@
+{
+  "name": "The Crease",
+  "description": "An editorial almanac and interactive guide to cricket — explore formats, live fielding geometry, historical eras, iconic grounds, all-time records, and the glossary of the game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
